@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="68" viewBox="0 0 900 68" fill="none" role="img" aria-label="Footer Banner (Light)">
+  <defs>
+    <linearGradient id="f-grad-l" x1="0" y1="0" x2="900" y2="68" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="50%" stop-color="#f6f8fa"/>
+      <stop offset="100%" stop-color="#ffffff"/>
+    </linearGradient>
+    <linearGradient id="f-accent-l" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1a7f37" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#1a7f37" stop-opacity="0.45"/>
+      <stop offset="70%" stop-color="#0969da" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#0969da" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .sans {
+      font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    }
+    .dot-fade {
+      animation: softPulse 3.6s ease-in-out infinite;
+    }
+    @keyframes softPulse {
+      0%, 100% { opacity: 0.35; }
+      50% { opacity: 0.95; }
+    }
+  </style>
+  <rect x="1" y="1" width="898" height="66" rx="12" fill="url(#f-grad-l)" stroke="#d0d7de" stroke-width="1"/>
+  <line x1="120" y1="1.5" x2="780" y2="1.5" stroke="url(#f-accent-l)" stroke-width="1.5"/>
+  <circle cx="168" cy="34" r="2.5" fill="#1a7f37" class="dot-fade"/>
+  <text x="450" y="38.5" text-anchor="middle" class="sans" font-size="13" fill="#57606a">
+    Thanks for stopping by  ·  <tspan fill="#1f2328">感谢来访，欢迎交流、提 Issue 或点个 Star</tspan>
+  </text>
+  <circle cx="732" cy="34" r="2.5" fill="#0969da" class="dot-fade"/>
+</svg>

@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="250" viewBox="0 0 900 250" fill="none" role="img" aria-label="GitHub Profile Hero Banner (Dark)">
+  <title>bromack241-ctrl — GitHub Profile Banner</title>
+  <defs>
+    <linearGradient id="bg-grad" x1="0" y1="0" x2="900" y2="250" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="55%" stop-color="#111824"/>
+      <stop offset="100%" stop-color="#0d1117"/>
+    </linearGradient>
+
+    <radialGradient id="glow-emerald" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(150 45) rotate(25) scale(310 190)">
+      <stop offset="0%" stop-color="#3fb950" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#3fb950" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glow-cyan" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(770 205) rotate(-18) scale(300 185)">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#58a6ff" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="name-grad" x1="150" y1="80" x2="430" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f0f6fc"/>
+      <stop offset="55%" stop-color="#79c0ff"/>
+      <stop offset="100%" stop-color="#56d364"/>
+    </linearGradient>
+
+    <linearGradient id="accent-line" x1="48" y1="0" x2="440" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3fb950" stop-opacity="0.7"/>
+      <stop offset="45%" stop-color="#58a6ff" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#30363d" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="top-beam" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#58a6ff" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#3fb950" stop-opacity="0"/>
+    </linearGradient>
+
+    <pattern id="dot-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#8b949e" fill-opacity="0.16"/>
+    </pattern>
+
+    <clipPath id="card-clip">
+      <rect x="1" y="1" width="898" height="248" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .sans {
+      font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+    }
+    .mono {
+      font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;
+    }
+    .glow-breathe {
+      animation: breathe 7s ease-in-out infinite;
+    }
+    .glow-breathe-delay {
+      animation: breathe 8.5s ease-in-out 1.5s infinite;
+    }
+    .pulse-ring {
+      transform-origin: 64px 51px;
+      animation: pulseRing 2.6s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+    }
+    .cursor-blink {
+      animation: blink 1.15s steps(2, start) infinite;
+    }
+    .beam-slide {
+      animation: slideBeam 6.5s ease-in-out infinite;
+    }
+    @keyframes breathe {
+      0%, 100% { opacity: 0.72; }
+      50% { opacity: 1; }
+    }
+    @keyframes pulseRing {
+      0% { transform: scale(1); opacity: 0.75; }
+      75% { transform: scale(2.4); opacity: 0; }
+      100% { transform: scale(2.4); opacity: 0; }
+    }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes slideBeam {
+      0% { transform: translateX(-220px); opacity: 0; }
+      20% { opacity: 0.85; }
+      80% { opacity: 0.85; }
+      100% { transform: translateX(760px); opacity: 0; }
+    }
+  </style>
+
+  <g clip-path="url(#card-clip)">
+    <!-- Base surface & subtle dot matrix -->
+    <rect x="0" y="0" width="900" height="250" fill="url(#bg-grad)"/>
+    <rect x="0" y="0" width="900" height="250" fill="url(#dot-grid)"/>
+
+    <!-- Ambient glows -->
+    <rect x="0" y="0" width="900" height="250" fill="url(#glow-emerald)" class="glow-breathe"/>
+    <rect x="0" y="0" width="900" height="250" fill="url(#glow-cyan)" class="glow-breathe-delay"/>
+
+    <!-- Animated subtle top border highlight beam -->
+    <rect x="0" y="1" width="240" height="1.5" fill="url(#top-beam)" class="beam-slide"/>
+
+    <!-- Status Pill -->
+    <rect x="48" y="38" width="276" height="26" rx="13" fill="#161b22" fill-opacity="0.88" stroke="#30363d" stroke-width="1"/>
+    <circle cx="64" cy="51" r="4" fill="#3fb950" fill-opacity="0.35" class="pulse-ring"/>
+    <circle cx="64" cy="51" r="3.6" fill="#3fb950"/>
+    <text x="78" y="55" class="mono" font-size="10.2" font-weight="500" fill="#8b949e" letter-spacing="0.9">BUILDING LOCAL-FIRST &amp; AI TOOLS</text>
+
+    <!-- Main Greeting & Name -->
+    <text x="48" y="116" class="sans" font-size="34" font-weight="700" letter-spacing="-0.6">
+      <tspan fill="#f0f6fc">Hi, I'm </tspan>
+      <tspan fill="url(#name-grad)">bromack241-ctrl</tspan>
+      <tspan fill="#3fb950" class="cursor-blink">_</tspan>
+    </text>
+
+    <!-- Bilingual Subtitle -->
+    <text x="48" y="152" class="sans" font-size="15.2" font-weight="500" fill="#c9d1d9">Full-Stack Builder  ·  AI Agent Tooling  ·  Local-First Apps</text>
+    <text x="48" y="179" class="sans" font-size="13.8" font-weight="400" fill="#8b949e">专注于零依赖效率工具、MCP 生态与 AI Agent 工作流</text>
+
+    <!-- Hairline divider & metadata -->
+    <line x1="48" y1="199" x2="440" y2="199" stroke="url(#accent-line)" stroke-width="1"/>
+    <text x="48" y="220" class="mono" font-size="11.2" fill="#6e7681">@bromack241-ctrl   /   Open Source   /   Craft &amp; Clarity</text>
+
+    <!-- Right-side Minimal Code Spec Card -->
+    <rect x="568" y="34" width="286" height="182" rx="14" fill="#161b22" fill-opacity="0.86" stroke="#30363d" stroke-width="1"/>
+    <!-- Card header -->
+    <circle cx="586" cy="49" r="3.2" fill="#484f58"/>
+    <circle cx="598" cy="49" r="3.2" fill="#484f58"/>
+    <circle cx="610" cy="49" r="3.2" fill="#484f58"/>
+    <text x="838" y="52.5" text-anchor="end" class="mono" font-size="10" fill="#6e7681">profile.config.ts</text>
+    <line x1="569" y1="63" x2="853" y2="63" stroke="#21262d" stroke-width="1"/>
+
+    <!-- Code Spec Rows -->
+    <g class="mono" font-size="10.4">
+      <text x="582" y="88" fill="#484f58">01</text>
+      <text x="604" y="88" fill="#79c0ff">focus:</text>
+      <text x="650" y="88" fill="#a5d6ff">["AI Agents", "MCP"]</text>
+
+      <text x="582" y="112" fill="#484f58">02</text>
+      <text x="604" y="112" fill="#79c0ff">craft:</text>
+      <text x="650" y="112" fill="#7ee787">"Zero-Dep &amp; Local-First"</text>
+
+      <text x="582" y="136" fill="#484f58">03</text>
+      <text x="604" y="136" fill="#79c0ff">stack:</text>
+      <text x="650" y="136" fill="#d2a8ff">["TS", "Vue 3", "Node.js"]</text>
+
+      <text x="582" y="160" fill="#484f58">04</text>
+      <text x="604" y="160" fill="#79c0ff">repos:</text>
+      <text x="650" y="160" fill="#ffa657">["split2day", "skillswitch"]</text>
+    </g>
+
+    <!-- Card bottom status strip -->
+    <rect x="582" y="177" width="258" height="25" rx="7" fill="#0d1117" stroke="#21262d" stroke-width="1"/>
+    <circle cx="595" cy="189.5" r="3" fill="#58a6ff"/>
+    <text x="606" y="193" class="mono" font-size="10" fill="#8b949e">status: <tspan fill="#e6edf3">shipping thoughtful tools</tspan></text>
+    <rect x="822" y="184.5" width="5.5" height="10" rx="1" fill="#3fb950" class="cursor-blink"/>
+  </g>
+
+  <!-- Crisp outer border -->
+  <rect x="1" y="1" width="898" height="248" rx="16" stroke="#30363d" stroke-width="1"/>
+</svg>
